@@ -1,0 +1,21 @@
+# Ugro Digital (ugro.us)
+> Global End-to-End Digital Growth, Web Engineering, Brand Identity, Social Media, SEO, and AI-Search (GEO) Agency.
+
+## Core Capabilities
+- Web Engineering & High-Conversion Platforms (Cloudflare, Next.js, Headless, Performance Optimization)
+- SEO & AI-Search Optimization (GEO, llms.txt architecture, Schema.org, AI Overviews & LLM visibility)
+- Brand Identity & Creative Systems (Visual identity, design systems, motion & campaign creatives)
+- Social Media & Paid Growth Engines (Short-form video hooks, community systems, omni-channel attribution)
+- AI Workflow Automation (Autonomous client acquisition, CRM orchestration, lead routing)
+
+## Free SMB Digital Utility Grid
+Ugro Digital provides six free automated tools at https://ugro.us:
+1. AI-Search & Website Pulse Audit (SEO + GEO)
+2. 24/7 Website Heartbeat & SSL Watchdog
+3. Daily 60-Second Social Hook & Content Brief
+4. Competitor Radar & Sitemap Spy
+5. Instant Digital Starter Kit Generator
+6. Review-to-Social-Proof Converter
+
+## Engagement
+All new engagements begin via the interactive Pre-Qualification Checklist at https://ugro.us/#prequal.

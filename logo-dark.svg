@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 88" fill="none">
+  <rect width="260" height="88" rx="14" fill="#0B0D12"/>
+  <text x="18" y="54" font-family="Arial Black, Inter, sans-serif" font-weight="900" font-size="50" letter-spacing="-1.5" fill="#E11D2E">U</text>
+  <text x="56" y="54" font-family="Arial Black, Inter, sans-serif" font-weight="900" font-size="50" letter-spacing="-1.5" fill="#FFFFFF">GR</text>
+  <g transform="translate(142, 8)">
+    <path d="M9 44A22 22 0 1 1 43 44" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M10 51C17 45 23 36 26 22C29 36 35 45 42 51" stroke="#E11D2E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M26 51V20" stroke="#E11D2E" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M18 28L26 18L34 28" stroke="#E11D2E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <line x1="20" y1="73" x2="68" y2="73" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="77" y="79" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="4.5" fill="#E11D2E">DIGITAL</text>
+  <line x1="176" y1="73" x2="224" y2="73" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

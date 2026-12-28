@@ -1,0 +1,41 @@
+name: Ugro Digital 24h Automated Utility Grid
+
+on:
+  schedule:
+    # 04:00 UTC: Heavy Watchdog, SSL Check & Competitor Sitemap Diffs
+    - cron: '0 4 * * *'
+    # 22:00 UTC: Refresh Global SMB Digital Health Index & Trigger Cloudflare Pages Deploy
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-autonomous-grid:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Watchdog, SSL & Competitor Sitemap Checks
+        env:
+          GAS_WEBHOOK_URL: ${{ secrets.GAS_WEBHOOK_URL }}
+          GAS_SHARED_SECRET: ${{ secrets.GAS_SHARED_SECRET }}
+        run: node scripts/watchdog-and-audit.mjs
+
+      - name: Rebuild Public Global SMB Health Index
+        run: node scripts/build-health-index.mjs
+
+      - name: Commit Updated Telemetry (Triggers Cloudflare Pages)
+        run: |
+          git config user.name "ugro-ai-bot"
+          git config user.email "bot@ugro.us"
+          git add public/data/health-index.json
+          git diff --staged --quiet || git commit -m "chore: automated daily SMB health index update"
+          git push

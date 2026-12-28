@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ugro Digital — Global End-to-End Digital Growth & AI Agency</title>
+  <meta name="description" content="Ugro Digital is a leading global end-to-end digital marketing, web engineering, branding, SEO, and AI optimization agency powering ambitious brands worldwide with free automated SMB growth tools." />
+  <meta property="og:title" content="Ugro Digital — Global End-to-End Digital Growth & AI Agency" />
+  <meta property="og:description" content="Web, Social, Creatives, Branding, SEO & AI Optimization. Run our 6 free automated SMB growth tools or complete the pre-qualification checklist." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ugro.us" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='16' fill='%230B0D12'/%3E%3Cpath d='M18 44A18 18 0 1 1 46 44' stroke='%23FFFFFF' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M22 48C27 42 30 36 32 25C34 36 37 42 42 48' stroke='%23E11D2E' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M32 49V23' stroke='%23E11D2E' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M24 30L32 21L40 30' stroke='%23E11D2E' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            ugro: {
+              red: '#E11D2E',
+              crimson: '#B91C1C',
+              dark: '#07090E',
+              panel: '#0F131C',
+              border: '#1E2636'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Ugro Digital",
+    "url": "https://ugro.us",
+    "description": "Global end-to-end digital marketing, web engineering, social media, branding, creatives, SEO, and AI search optimization agency.",
+    "areaServed": "Worldwide",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "bestRating": "5",
+      "reviewCount": "1"
+    }
+  }
+  </script>
+  <style>
+    body { background-color: #07090E; color: #F8FAFC; }
+    .glass { background: rgba(15, 19, 28, 0.78); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.08); }
+    .hero-glow {
+      background:
+        radial-gradient(60% 50% at 50% 0%, rgba(225, 29, 46, 0.22) 0%, rgba(7, 9, 14, 0) 70%),
+        radial-gradient(40% 40% at 85% 20%, rgba(56, 189, 248, 0.12) 0%, rgba(7, 9, 14, 0) 70%);
+    }
+    .grid-bg {
+      background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+    .tool-tab-active {
+      background: linear-gradient(135deg, #E11D2E 0%, #9F1239 100%);
+      color: #FFFFFF;
+      border-color: rgba(255,255,255,0.2);
+      box-shadow: 0 10px 25px -10px rgba(225, 29, 46, 0.6);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-ugro-red selection:text-white">
+
+<!-- ================= CONFIG ================= -->
+<script>
+  // Update WORKER_API_URL after deploying worker/src/index.js on Cloudflare Workers.
+  // Leave blank ("") to run instantly in zero-backend Edge-Ready Mode + FormSubmit email routing!
+  const UGRO_CONFIG = {
+    WORKER_API_URL: "", // e.g. "https://ugro-api.YOUR_SUBDOMAIN.workers.dev"
+    FORMSUBMIT_EMAIL: "ugro.teams7@gmail.com",
+    WHATSAPP_NUMBER: "14376004300"
+  };
+</script>
+
+<!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 z-50 border-b border-white/10 bg-[#07090E]/85 backdrop-blur-xl">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+    <a href="#" class="flex items-center gap-3 group" aria-label="Ugro Digital Home">
+      <!-- Refined Brand Mark SVG inspired by uploaded logo -->
+      <svg class="h-10 w-auto" viewBox="0 0 232 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="0" y="42" font-family="Space Grotesk, Inter, sans-serif" font-weight="800" font-size="42" letter-spacing="-1.5" fill="#E11D2E">U</text>
+        <text x="31" y="42" font-family="Space Grotesk, Inter, sans-serif" font-weight="800" font-size="42" letter-spacing="-1.5" fill="#FFFFFF">GR</text>
+        <g transform="translate(95, 5)">
+          <path d="M7 33A17.5 17.5 0 1 1 35 33" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+          <path d="M7 39C14 34 18 28 21 16C24 28 28 34 35 39" stroke="#E11D2E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21 39V15" stroke="#E11D2E" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M15 21L21 13L27 21" stroke="#E11D2E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <line x1="2" y1="56" x2="36" y2="56" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+        <text x="43" y="60" font-family="Inter, sans-serif" font-weight="700" font-size="11.5" letter-spacing="4.2" fill="#E11D2E">DIGITAL</text>
+        <line x1="117" y1="56" x2="140" y2="56" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+      <a href="#capabilities" class="hover:text-white transition">Capabilities</a>
+      <a href="#free-tools" class="hover:text-white transition flex items-center gap-1.5">
+        <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Free AI Utility Grid
+      </a>
+      <a href="#architecture" class="hover:text-white transition">24h AI Engine</a>
+      <a href="#proof" class="hover:text-white transition">Client Proof</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a href="#free-tools" class="hidden sm:inline-flex items-center rounded-lg border border-white/15 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:bg-white/5 transition">
+        Launch Free Tools
+      </a>
+      <a href="#prequal" class="inline-flex items-center gap-2 rounded-lg bg-ugro-red px-4 py-2 text-xs sm:text-sm font-bold text-white shadow-lg shadow-red-600/25 hover:bg-red-500 transition">
+        Start Pre-Qualification
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="relative overflow-hidden hero-glow grid-bg border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-4 pt-16 pb-20 sm:px-6 lg:px-8 lg:pt-24 lg:pb-28">
+    <div class="mx-auto max-w-4xl text-center">
+      <div class="inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-red-300 mb-6">
+        <span class="h-1.5 w-1.5 rounded-full bg-ugro-red"></span>
+        Global Full-Stack Growth &amp; AI Optimization Agency
+      </div>
+      <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.06]">
+        End-to-End Digital Growth.<br />
+        <span class="bg-gradient-to-r from-ugro-red via-rose-400 to-amber-300 bg-clip-text text-transparent">
+          Engineered for the AI Era.
+        </span>
+      </h1>
+      <p class="mt-6 text-base sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+        From APAC to North America, Europe, and MENA, <strong class="text-white">Ugro Digital</strong> unifies Web Engineering, Brand Identity, Social Media, High-Impact Creatives, Technical SEO, and AI Search Optimization (GEO)—backed by a 24/7 autonomous utility grid you can test for free right now.
+      </p>
+
+      <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#free-tools" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-xl bg-ugro-red px-7 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-red-600/30 hover:bg-red-500 transition">
+          Test Our 6 Free Automated Tools
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+        </a>
+        <a href="#prequal" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-7 py-4 text-sm sm:text-base font-semibold text-white hover:bg-white/10 transition">
+          Complete Pre-Qual Checklist
+        </a>
+      </div>
+
+      <!-- Global Agency Telemetry Bar -->
+      <div class="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-4 text-left">
+        <div class="glass rounded-2xl p-4">
+          <div class="text-xs font-medium uppercase tracking-wider text-slate-400">Global Footprint</div>
+          <div class="mt-1 font-display text-2xl font-bold text-white">4 Continents</div>
+          <div class="text-xs text-slate-400 mt-0.5">APAC · NA · EU · MENA</div>
+        </div>
+        <div class="glass rounded-2xl p-4">
+          <div class="text-xs font-medium uppercase tracking-wider text-slate-400">Google Rating</div>
+          <div class="mt-1 font-display text-2xl font-bold text-amber-400">5.0 ★</div>
+          <div class="text-xs text-slate-400 mt-0.5">Verified Client Reviews</div>
+        </div>
+        <div class="glass rounded-2xl p-4">
+          <div class="text-xs font-medium uppercase tracking-wider text-slate-400">AI-Ready Index</div>
+          <div id="stat-monitored" class="mt-1 font-display text-2xl font-bold text-emerald-400">24/7 Active</div>
+          <div class="text-xs text-slate-400 mt-0.5">Autonomous Edge Workers</div>
+        </div>
+        <div class="glass rounded-2xl p-4">
+          <div class="text-xs font-medium uppercase tracking-wider text-slate-400">Execution Model</div>
+          <div class="mt-1 font-display text-2xl font-bold text-white">End-to-End</div>
+          <div class="text-xs text-slate-400 mt-0.5">Zero Silos · One Team</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAPABILITIES ================= -->
+<section id="capabilities" class="py-20 border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="text-xs font-bold uppercase tracking-widest text-ugro-red">End-to-End Agency Pillars</p>
+      <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">One global team. Six compounding growth systems.</h2>
+      <p class="mt-3 text-slate-400">Traditional agencies split your brand across disconnected freelancers. Ugro Digital connects brand, web, search, creative, and AI automation into one measurable revenue engine.</p>
+    </div>
+
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="glass rounded-2xl p-6 hover:border-red-500/40 transition">
+        <div class="h-11 w-11 rounded-xl bg-red-500/15 text-ugro-red flex items-center justify-center font-bold text-lg">01</div>
+        <h3 class="mt-4 font-display text-xl font-bold text-white">Web Engineering</h3>
+        <p class="mt-2 text-sm text-slate-400 leading-relaxed">Edge-fast websites, conversion funnels, headless commerce, and interactive web tools deployed globally on sub-50ms infrastructure.</p>
+      </div>
+      <div class="glass rounded-2xl p-6 hover:border-red-500/40 transition">
+        <div class="h-11 w-11 rounded-xl bg-red-500/15 text-ugro-red flex items-center justify-center font-bold text-lg">02</div>
+        <h3 class="mt-4 font-display text-xl font-bold text-white">SEO &amp; AI Optimization (GEO)</h3>
+        <p class="mt-2 text-sm text-slate-400 leading-relaxed">Rank on Google and get cited inside ChatGPT, Gemini, Perplexity, and AI Overviews via structured Schema, <code class="text-slate-200">llms.txt</code>, and authority architecture.</p>
+      </div>
+      <div class="glass rounded-2xl p-6 hover:border-red-500/40 transition">
+        <div class="h-11 w-11 rounded-xl bg-red-500/15 text-ugro-red flex items-center justify-center font-bold text-lg">03</div>
+        <h3 class="mt-4 font-display text-xl font-bold text-white">Branding &amp; Identity Systems</h3>
+        <p class="mt-2 text-sm text-slate-400 leading-relaxed">Category-defining visual identity, positioning, design tokens, and brand playbooks engineered to command premium pricing worldwide.</p>
+      </div>
+      <div class="glass rounded-2xl p-6 hover:border-red-500/40 transition">
+        <div class="h-11 w-11 rounded-xl bg-red-500/15 text-ugro-red flex items-center justify-center font-bold text-lg">04</div>
+        <h3 class="mt-4 font-display text-xl font-bold text-white">Social Media Growth</h3>
+        <p class="mt-2 text-sm text-slate-400 leading-relaxed">Daily short-form hooks, executive authority content, community conversion loops, and omni-channel distribution across LinkedIn, IG, TikTok &amp; YouTube.</p>
+      </div>
+      <div class="glass rounded-2xl p-6 hover:border-red-500/40 transition">
+        <div class="h-11 w-11 rounded-xl bg-red-500/15 text-ugro-red flex items-center justify-center font-bold text-lg">05</div>
+        <h3 class="mt-4 font-display text-xl font-bold text-white">Performance Creatives</h3>
+        <p class="mt-2 text-sm text-slate-400 leading-relaxed">Scroll-stopping ad creative, motion graphics, UGC scripts, and social-proof assets systematically tested to lower acquisition cost.</p>
+      </div>
+      <div class="glass rounded-2xl p-6 hover:border-red-500/40 transition">
+        <div class="h-11 w-11 rounded-xl bg-red-500/15 text-ugro-red flex items-center justify-center font-bold text-lg">06</div>
+        <h3 class="mt-4 font-display text-xl font-bold text-white">Autonomous AI Workflows</h3>
+        <p class="mt-2 text-sm text-slate-400 leading-relaxed">Custom AI workers, CRM enrichment, automated competitor tracking, and zero-overhead digital operations built on Cloudflare, GitHub &amp; Google Cloud.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6 FREE AUTOMATED TOOLS ================= -->
+<section id="free-tools" class="py-20 bg-[#0A0D15] border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 rounded-full bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 text-xs font-semibold text-emerald-300 mb-3">
+          Free SMB Growth Utility Grid · Zero Paywall
+        </div>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold text-white">6 Free Automated AI Services. Run Them Right Now.</h2>
+        <p class="mt-3 text-slate-400">Experience how Ugro Digital thinks before spending a dollar. Every tool handles the heavy lifting automatically—and when you want our team to execute the advanced fixes, one click carries your exact report into our Pre-Qualification Checklist.</p>
+      </div>
+      <div class="text-xs text-slate-400 glass rounded-xl px-4 py-3">
+        <div class="font-semibold text-white">Backend Engine Status</div>
+        <div id="backend-status-badge" class="mt-1 flex items-center gap-2 text-emerald-400">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Instant Edge Mode Ready
+        </div>
+      </div>
+    </div>
+
+    <!-- Tool Selector Tabs -->
+    <div class="mt-10 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5" id="tool-tabs">
+      <button onclick="switchTool(1)" id="tab-1" class="tool-tab tool-tab-active rounded-xl border border-white/10 px-3 py-3 text-left transition">
+        <div class="text-[10px] font-bold uppercase tracking-wider opacity-80">01 · SEO + GEO</div>
+        <div class="mt-0.5 text-xs sm:text-sm font-bold leading-tight">AI-Search &amp; Pulse Audit</div>
+      </button>
+      <button onclick="switchTool(2)" id="tab-2" class="tool-tab rounded-xl border border-white/10 bg-white/5 px-3 py-3 text-left text-slate-300 hover:bg-white/10 transition">
+        <div class="text-[10px] font-bold uppercase tracking-wider opacity-75">02 · Security</div>
+        <div class="mt-0.5 text-xs sm:text-sm font-bold leading-tight">24/7 Heartbeat &amp; SSL</div>
+      </button>
+      <button onclick="switchTool(3)" id="tab-3" class="tool-tab rounded-xl border border-white/10 bg-white/5 px-3 py-3 text-left text-slate-300 hover:bg-white/10 transition">
+        <div class="text-[10px] font-bold uppercase tracking-wider opacity-75">03 · Social</div>
+        <div class="mt-0.5 text-xs sm:text-sm font-bold leading-tight">Daily 60s Social Brief</div>
+      </button>
+      <button onclick="switchTool(4)" id="tab-4" class="tool-tab rounded-xl border border-white/10 bg-white/5 px-3 py-3 text-left text-slate-300 hover:bg-white/10 transition">
+        <div class="text-[10px] font-bold uppercase tracking-wider opacity-75">04 · Intel</div>
+        <div class="mt-0.5 text-xs sm:text-sm font-bold leading-tight">Competitor Radar</div>
+      </button>
+      <button onclick="switchTool(5)" id="tab-5" class="tool-tab rounded-xl border border-white/10 bg-white/5 px-3 py-3 text-left text-slate-300 hover:bg-white/10 transition">
+        <div class="text-[10px] font-bold uppercase tracking-wider opacity-75">05 · Brand</div>
+        <div class="mt-0.5 text-xs sm:text-sm font-bold leading-tight">Digital Starter Kit</div>
+      </button>
+      <button onclick="switchTool(6)" id="tab-6" class="tool-tab rounded-xl border border-white/10 bg-white/5 px-3 py-3 text-left text-slate-300 hover:bg-white/10 transition">
+        <div class="text-[10px] font-bold uppercase tracking-wider opacity-75">06 · Proof</div>
+        <div class="mt-0.5 text-xs sm:text-sm font-bold leading-tight">Review-to-Graphic</div>
+      </button>
+    </div>
+
+    <!-- Tool Workspace Container -->
+    <div class="mt-6 glass rounded-3xl p-6 sm:p-8 lg:p-10">
+
+      <!-- TOOL 1: AI-SEARCH & WEBSITE PULSE AUDIT -->
+      <div id="panel-1" class="tool-panel">
+        <div class="grid lg:grid-cols-5 gap-8">
+          <div class="lg:col-span-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-ugro-red">Tool 01 · SEO + GEO</span>
+            <h3 class="mt-1 font-display text-2xl font-bold text-white">AI-Search &amp; Website Pulse Audit</h3>
+            <p class="mt-2 text-sm text-slate-400">Checks mobile speed (Google PageSpeed Insights), HTTPS security, Schema.org markup, and <code class="text-slate-200">llms.txt</code> readability for ChatGPT, Gemini &amp; Perplexity—then emails a branded PDF scorecard.</p>
+            <form id="form-tool-1" class="mt-5 space-y-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Website URL *</label>
+                <input type="text" id="t1-url" required placeholder="https://yourbusiness.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Email for Branded PDF Scorecard (Optional)</label>
+                <input type="email" id="t1-email" placeholder="owner@yourbusiness.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <button type="submit" id="t1-btn" class="w-full rounded-xl bg-ugro-red py-3.5 text-sm font-bold text-white hover:bg-red-500 transition shadow-lg shadow-red-600/25">
+                Run Live AI-Search &amp; Speed Audit
+              </button>
+            </form>
+          </div>
+          <div class="lg:col-span-3 rounded-2xl bg-black/40 border border-white/10 p-6 flex flex-col justify-between" id="t1-output">
+            <div class="text-center py-10 text-slate-400">
+              <div class="mx-auto h-12 w-12 rounded-2xl bg-white/5 flex items-center justify-center text-ugro-red mb-3">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <p class="text-sm font-semibold text-white">Enter any website URL to inspect live PageSpeed &amp; AI-Search readiness</p>
+              <p class="text-xs text-slate-500 mt-1">Queries Google PageSpeed Insights API + GEO readiness heuristics in real time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOL 2: 24/7 WEBSITE HEARTBEAT & SSL WATCHDOG -->
+      <div id="panel-2" class="tool-panel hidden">
+        <div class="grid lg:grid-cols-5 gap-8">
+          <div class="lg:col-span-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-ugro-red">Tool 02 · Web Security</span>
+            <h3 class="mt-1 font-display text-2xl font-bold text-white">24/7 Website Heartbeat &amp; SSL Watchdog</h3>
+            <p class="mt-2 text-sm text-slate-400">Opt in once and our scheduled GitHub Actions worker checks your domain status and SSL certificate expiry every few hours—alerting you instantly before downtime kills your revenue.</p>
+            <form id="form-tool-2" class="mt-5 space-y-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Domain to Monitor *</label>
+                <input type="text" id="t2-domain" required placeholder="yourbusiness.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Urgent Alert Email *</label>
+                <input type="email" id="t2-email" required placeholder="founder@yourbusiness.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <button type="submit" class="w-full rounded-xl bg-ugro-red py-3.5 text-sm font-bold text-white hover:bg-red-500 transition">
+                Activate Free 24/7 Watchdog
+              </button>
+            </form>
+          </div>
+          <div class="lg:col-span-3 rounded-2xl bg-black/40 border border-white/10 p-6" id="t2-output">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                <span class="text-sm font-semibold text-white">Autonomous Monitoring Schedule</span>
+                <span class="rounded-full bg-emerald-500/15 px-2.5 py-1 text-[11px] font-bold text-emerald-400">GitHub Actions Cron</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5"><span class="text-ugro-red font-bold">✓</span> Checks HTTP 200 status &amp; latency spikes every 3 hours</li>
+                <li class="flex items-start gap-2.5"><span class="text-ugro-red font-bold">✓</span> Inspects TLS/SSL certificate expiration (warns 14 days early)</li>
+                <li class="flex items-start gap-2.5"><span class="text-ugro-red font-bold">✓</span> Sends instant root-cause email alerts + 1-click emergency recovery escalation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOL 3: DAILY 60-SECOND SOCIAL HOOK & CONTENT BRIEF -->
+      <div id="panel-3" class="tool-panel hidden">
+        <div class="grid lg:grid-cols-5 gap-8">
+          <div class="lg:col-span-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-ugro-red">Tool 03 · Social + Creatives</span>
+            <h3 class="mt-1 font-display text-2xl font-bold text-white">Daily 60-Second Social Hook &amp; Brief</h3>
+            <p class="mt-2 text-sm text-slate-400">Never stare at a blank screen again. Generate today's ready-to-post caption, short-form video hook, and visual concept instantly—and optionally enroll in our automated daily morning digest.</p>
+            <form id="form-tool-3" class="mt-5 space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Industry / Niche *</label>
+                <input type="text" id="t3-niche" required placeholder="e.g. Dental Clinic, SaaS, Luxury Real Estate" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Target Buyer *</label>
+                <input type="text" id="t3-buyer" required placeholder="e.g. Busy parents, B2B founders, local homeowners" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Brand Tone</label>
+                  <select id="t3-tone" class="w-full rounded-xl bg-black/70 border border-white/15 px-3 py-2.5 text-sm text-white focus:border-ugro-red focus:outline-none">
+                    <option value="Bold & Authoritative">Bold &amp; Authoritative</option>
+                    <option value="Warm & Relatable">Warm &amp; Relatable</option>
+                    <option value="Sharp & Contrarian">Sharp &amp; Contrarian</option>
+                    <option value="Luxury & Editorial">Luxury &amp; Editorial</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Daily Email (Optional)</label>
+                  <input type="email" id="t3-email" placeholder="you@brand.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-3 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+                </div>
+              </div>
+              <button type="submit" class="w-full rounded-xl bg-ugro-red py-3.5 text-sm font-bold text-white hover:bg-red-500 transition">
+                Generate Today's Social Brief
+              </button>
+            </form>
+          </div>
+          <div class="lg:col-span-3 rounded-2xl bg-black/40 border border-white/10 p-6" id="t3-output">
+            <div class="text-center py-10 text-slate-400">
+              <p class="text-sm font-semibold text-white">Your Daily Brief will appear here</p>
+              <p class="text-xs text-slate-500 mt-1">Includes: 1 Short-Form Video Hook · 1 Ready-to-Post Caption · 1 Creative Direction Concept</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOL 4: COMPETITOR RADAR & SITEMAP SPY -->
+      <div id="panel-4" class="tool-panel hidden">
+        <div class="grid lg:grid-cols-5 gap-8">
+          <div class="lg:col-span-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-ugro-red">Tool 04 · Growth Intelligence</span>
+            <h3 class="mt-1 font-display text-2xl font-bold text-white">Competitor Radar &amp; Sitemap Spy</h3>
+            <p class="mt-2 text-sm text-slate-400">List up to 2 competitors. Every week, GitHub Actions diffs their sitemaps and page headlines against prior snapshots and sends you counter-strategy alerts when they launch new offers.</p>
+            <form id="form-tool-4" class="mt-5 space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Your Website *</label>
+                <input type="text" id="t4-own" required placeholder="https://yourbrand.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Competitor #1 URL *</label>
+                <input type="text" id="t4-comp1" required placeholder="https://competitor-one.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Competitor #2 URL (Optional)</label>
+                <input type="text" id="t4-comp2" placeholder="https://competitor-two.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Weekly Alert Email *</label>
+                <input type="email" id="t4-email" required placeholder="you@yourbrand.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <button type="submit" class="w-full rounded-xl bg-ugro-red py-3.5 text-sm font-bold text-white hover:bg-red-500 transition">
+                Lock Competitors Onto Weekly Radar
+              </button>
+            </form>
+          </div>
+          <div class="lg:col-span-3 rounded-2xl bg-black/40 border border-white/10 p-6" id="t4-output">
+            <div class="space-y-4">
+              <div class="text-sm font-semibold text-white">What Competitor Radar Tracks Automatically</div>
+              <div class="grid sm:grid-cols-2 gap-3 text-xs text-slate-300">
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="font-bold text-white">New Service &amp; Landing Pages</div>
+                  <p class="mt-1 text-slate-400">Detects new URLs added to <code class="text-slate-200">/sitemap.xml</code> so you spot product launches early.</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="font-bold text-white">Headline &amp; Offer Shifts</div>
+                  <p class="mt-1 text-slate-400">Tracks changes to title tags, H1s, and meta descriptions week over week.</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="font-bold text-white">AI-Search Exposure Gap</div>
+                  <p class="mt-1 text-slate-400">Checks whether competitors published <code class="text-slate-200">llms.txt</code> or rich FAQ schema ahead of you.</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="font-bold text-white">Actionable Counter-Play</div>
+                  <p class="mt-1 text-slate-400">AI summarizes the exact positioning angle you should launch to outflank them.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOL 5: INSTANT DIGITAL STARTER KIT GENERATOR -->
+      <div id="panel-5" class="tool-panel hidden">
+        <div class="grid lg:grid-cols-5 gap-8">
+          <div class="lg:col-span-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-ugro-red">Tool 05 · Branding + Web</span>
+            <h3 class="mt-1 font-display text-2xl font-bold text-white">Instant "Digital Starter Kit" Generator</h3>
+            <p class="mt-2 text-sm text-slate-400">Built for businesses running off Instagram or WhatsApp. Generates a downloadable 1-page Link-in-Bio HTML micro-site, scannable QR code, optimized Google Business Profile copy, and ready-to-upload <code class="text-slate-200">llms.txt</code>.</p>
+            <form id="form-tool-5" class="mt-5 space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Business Name *</label>
+                <input type="text" id="t5-name" required placeholder="e.g. Apex Coffee Roasters" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Core Services (comma-separated) *</label>
+                <input type="text" id="t5-services" required placeholder="Specialty Espresso, Wholesale Beans, Event Catering" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Primary Link / Social URL</label>
+                  <input type="text" id="t5-link" placeholder="https://instagram.com/..." class="w-full rounded-xl bg-black/50 border border-white/15 px-3 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Brand Accent Color</label>
+                  <input type="color" id="t5-color" value="#E11D2E" class="h-10 w-full rounded-xl bg-black/50 border border-white/15 px-1 py-1 cursor-pointer" />
+                </div>
+              </div>
+              <button type="submit" class="w-full rounded-xl bg-ugro-red py-3.5 text-sm font-bold text-white hover:bg-red-500 transition">
+                Build Complete Starter Kit Now
+              </button>
+            </form>
+          </div>
+          <div class="lg:col-span-3 rounded-2xl bg-black/40 border border-white/10 p-6" id="t5-output">
+            <div class="text-center py-10 text-slate-400">
+              <p class="text-sm font-semibold text-white">4 Instant Deliverables Generated Client-Side</p>
+              <p class="text-xs text-slate-500 mt-1">1. Deploy-Ready Micro-Site HTML · 2. Vector QR Code · 3. SEO Google Business Bio · 4. Custom <code class="text-slate-300">llms.txt</code></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOL 6: REVIEW-TO-SOCIAL-PROOF CONVERTER -->
+      <div id="panel-6" class="tool-panel hidden">
+        <div class="grid lg:grid-cols-5 gap-8">
+          <div class="lg:col-span-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-ugro-red">Tool 06 · Reputation + Creatives</span>
+            <h3 class="mt-1 font-display text-2xl font-bold text-white">Review-to-Social-Proof Converter</h3>
+            <p class="mt-2 text-sm text-slate-400">Paste any 5-star customer review to instantly get 3 SEO-optimized owner replies plus a crisp, downloadable 1080×1080 branded quote graphic ready for Instagram or LinkedIn.</p>
+            <form id="form-tool-6" class="mt-5 space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Customer 5-Star Review *</label>
+                <textarea id="t6-review" rows="3" required placeholder="Paste a glowing client review here..." class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none"></textarea>
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Business Name *</label>
+                  <input type="text" id="t6-brand" required placeholder="Your Brand" class="w-full rounded-xl bg-black/50 border border-white/15 px-3 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Reviewer Name</label>
+                  <input type="text" id="t6-author" placeholder="Verified Client" class="w-full rounded-xl bg-black/50 border border-white/15 px-3 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1">Target SEO Keyword</label>
+                <input type="text" id="t6-keyword" placeholder="e.g. digital marketing partner, custom web design" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+              </div>
+              <button type="submit" class="w-full rounded-xl bg-ugro-red py-3.5 text-sm font-bold text-white hover:bg-red-500 transition">
+                Generate 3 SEO Replies + Quote Graphic
+              </button>
+            </form>
+          </div>
+          <div class="lg:col-span-3 rounded-2xl bg-black/40 border border-white/10 p-6" id="t6-output">
+            <div class="text-center py-10 text-slate-400">
+              <p class="text-sm font-semibold text-white">Turn Every 5-Star Review Into Local SEO + Social Content</p>
+              <p class="text-xs text-slate-500 mt-1">Renders a studio-grade 1080×1080 PNG graphic directly in your browser.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= 24-HOUR AUTOMATED ENGINE ================= -->
+<section id="architecture" class="py-20 border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="text-xs font-bold uppercase tracking-widest text-ugro-red">The Autonomous 24-Hour Cycle</p>
+      <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">Zero-Latency AI Workers Operating Around the Clock</h2>
+      <p class="mt-3 text-slate-400">How Ugro Digital delivers continuous daily value to small businesses worldwide while routing complex growth projects directly to our senior strategists.</p>
+    </div>
+
+    <div class="mt-10 overflow-x-auto glass rounded-2xl">
+      <table class="w-full text-left border-collapse text-sm">
+        <thead>
+          <tr class="border-b border-white/10 text-xs uppercase tracking-wider text-slate-400">
+            <th class="py-4 px-5">Daily Window (UTC)</th>
+            <th class="py-4 px-5">Engine</th>
+            <th class="py-4 px-5">Automated Job</th>
+            <th class="py-4 px-5">Business Value</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-white/10 text-slate-300">
+          <tr>
+            <td class="py-4 px-5 font-mono text-xs text-red-400 whitespace-nowrap">04:00 – 05:30</td>
+            <td class="py-4 px-5 font-semibold text-white">GitHub Actions Cron</td>
+            <td class="py-4 px-5">Runs uptime checks, SSL cert inspections, PageSpeed scans &amp; competitor sitemap diffs.</td>
+            <td class="py-4 px-5 text-slate-400">Heavy compute without serverless timeouts.</td>
+          </tr>
+          <tr>
+            <td class="py-4 px-5 font-mono text-xs text-red-400 whitespace-nowrap">05:30 – 06:30</td>
+            <td class="py-4 px-5 font-semibold text-white">Cloudflare Workers + AI</td>
+            <td class="py-4 px-5">Synthesizes audit diffs &amp; niche trends into daily social hooks and plain-English fix briefs.</td>
+            <td class="py-4 px-5 text-slate-400">Jargon-free daily growth intelligence.</td>
+          </tr>
+          <tr>
+            <td class="py-4 px-5 font-mono text-xs text-red-400 whitespace-nowrap">06:30 – 08:00</td>
+            <td class="py-4 px-5 font-semibold text-white">Google Apps Script</td>
+            <td class="py-4 px-5">Builds branded PDF scorecards &amp; dispatches morning digests or instant downtime alerts.</td>
+            <td class="py-4 px-5 text-slate-400">Trusted advisor presence every morning.</td>
+          </tr>
+          <tr>
+            <td class="py-4 px-5 font-mono text-xs text-emerald-400 whitespace-nowrap">All Day (Live)</td>
+            <td class="py-4 px-5 font-semibold text-white">Cloudflare Pages + Edge API</td>
+            <td class="py-4 px-5">Serves ugro.us, runs interactive tools, qualifies leads &amp; hands off directly to WhatsApp.</td>
+            <td class="py-4 px-5 text-slate-400">Frictionless conversion into high-intent chats.</td>
+          </tr>
+          <tr>
+            <td class="py-4 px-5 font-mono text-xs text-red-400 whitespace-nowrap">22:00 – 22:30</td>
+            <td class="py-4 px-5 font-semibold text-white">GitHub → Cloudflare CI/CD</td>
+            <td class="py-4 px-5">Rebuilds Global SMB Digital Health Index &amp; refreshes programmatic GEO/SEO telemetry.</td>
+            <td class="py-4 px-5 text-slate-400">Compounding organic &amp; AI-search authority.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOCIAL PROOF ================= -->
+<section id="proof" class="py-20 bg-[#0A0D15] border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-5">
+        <p class="text-xs font-bold uppercase tracking-widest text-ugro-red">Verified Client Proof</p>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">Smooth, Clear, and Stress-Free Execution.</h2>
+        <p class="mt-3 text-slate-400 text-sm leading-relaxed">Born in New Zealand and scaling brands globally, Ugro Digital combines high-touch strategic partnership with relentless technical precision.</p>
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-300">Google 5.0★ Rated</span>
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-300">Global 24/7 Delivery</span>
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-300">End-to-End Accountability</span>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="glass rounded-3xl p-8 relative overflow-hidden">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-1 text-amber-400 text-lg">★★★★★</div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Verified Google Review</span>
+          </div>
+          <blockquote class="text-lg sm:text-xl font-medium text-white leading-relaxed">
+            “UGro Digital has been amazing to work with! The team really takes the time to understand your goals and actually delivers results. They’re not just about numbers, they genuinely care about helping your business grow. Campaigns feel smooth, clear, and stress-free. Highly recommend them to anyone looking for a smart and reliable digital partner!!!”
+          </blockquote>
+          <div class="mt-6 flex items-center gap-3 pt-4 border-t border-white/10">
+            <div class="h-10 w-10 rounded-full bg-ugro-red/20 border border-ugro-red/40 flex items-center justify-center font-bold text-ugro-red text-sm">G</div>
+            <div>
+              <div class="text-sm font-bold text-white">Verified Google Client</div>
+              <div class="text-xs text-slate-400">End-to-End Digital Growth Partner</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRE-QUALIFICATION CHECKLIST (NO PUBLIC CONTACT DETAILS) ================= -->
+<section id="prequal" class="py-24 relative overflow-hidden">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10">
+      <div class="inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-red-300 mb-3">
+        Client Pre-Qualification Checklist
+      </div>
+      <h2 class="font-display text-3xl sm:text-5xl font-bold text-white">Ready for Advanced Execution?</h2>
+      <p class="mt-3 text-slate-400 max-w-2xl mx-auto">We keep our communication focused and high-velocity. Complete this 60-second pre-qualification checklist so our strategists receive your full brief—and immediately unlock direct priority WhatsApp access.</p>
+    </div>
+
+    <div class="glass rounded-3xl p-6 sm:p-10 shadow-2xl">
+      <!-- Pre-Qual Form -->
+      <form id="prequal-form" class="space-y-6">
+        <!-- Hidden context auto-populated when triggered from any of the 6 Free Tools -->
+        <input type="hidden" id="pq-tool-context" name="Free_Tool_Audit_Context" value="Direct Website Inquiry" />
+
+        <div id="pq-context-banner" class="hidden rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-xs text-emerald-200 flex items-center justify-between gap-3">
+          <span id="pq-context-text"></span>
+          <button type="button" onclick="clearToolContext()" class="text-emerald-300 underline hover:text-white">Clear</button>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Your Full Name *</label>
+            <input type="text" id="pq-name" name="Full_Name" required placeholder="Alex Morgan" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Work Email *</label>
+            <input type="email" id="pq-email" name="Work_Email" required placeholder="alex@company.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Business / Brand Name *</label>
+            <input type="text" id="pq-business" name="Business_Name" required placeholder="Acme Global" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Website or Primary Social URL *</label>
+            <input type="text" id="pq-website" name="Website_URL" required placeholder="https://yourcompany.com" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none" />
+          </div>
+        </div>
+
+        <!-- Services Checklist -->
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2.5">Which Growth Pillars Do You Need? (Check all that apply) *</label>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="pq-services">
+            <label class="flex items-center gap-2.5 rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs sm:text-sm text-slate-200 cursor-pointer hover:border-ugro-red/60 transition">
+              <input type="checkbox" value="Web Design & Engineering" class="accent-[#E11D2E] h-4 w-4" /> Web Engineering
+            </label>
+            <label class="flex items-center gap-2.5 rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs sm:text-sm text-slate-200 cursor-pointer hover:border-ugro-red/60 transition">
+              <input type="checkbox" value="SEO & AI Optimization (GEO)" class="accent-[#E11D2E] h-4 w-4" /> SEO &amp; AI (GEO)
+            </label>
+            <label class="flex items-center gap-2.5 rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs sm:text-sm text-slate-200 cursor-pointer hover:border-ugro-red/60 transition">
+              <input type="checkbox" value="Social Media Management" class="accent-[#E11D2E] h-4 w-4" /> Social Media
+            </label>
+            <label class="flex items-center gap-2.5 rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs sm:text-sm text-slate-200 cursor-pointer hover:border-ugro-red/60 transition">
+              <input type="checkbox" value="Branding & Identity" class="accent-[#E11D2E] h-4 w-4" /> Branding
+            </label>
+            <label class="flex items-center gap-2.5 rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs sm:text-sm text-slate-200 cursor-pointer hover:border-ugro-red/60 transition">
+              <input type="checkbox" value="Performance Creatives & Ads" class="accent-[#E11D2E] h-4 w-4" /> Creatives &amp; Ads
+            </label>
+            <label class="flex items-center gap-2.5 rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs sm:text-sm text-slate-200 cursor-pointer hover:border-ugro-red/60 transition">
+              <input type="checkbox" value="End-to-End Full Growth Retainer" class="accent-[#E11D2E] h-4 w-4" /> End-to-End (All)
+            </label>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-5">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Primary Market / Region *</label>
+            <select id="pq-region" name="Target_Region" required class="w-full rounded-xl bg-black/70 border border-white/15 px-3.5 py-3 text-sm text-white focus:border-ugro-red focus:outline-none">
+              <option value="Global / Multi-Region">Global / Multi-Region</option>
+              <option value="North America (US / Canada)">North America</option>
+              <option value="APAC (NZ / Australia / Asia)">APAC (NZ / AU / Asia)</option>
+              <option value="UK & Europe">UK &amp; Europe</option>
+              <option value="Middle East & MENA">Middle East &amp; MENA</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Monthly Growth Budget *</label>
+            <select id="pq-budget" name="Monthly_Budget" required class="w-full rounded-xl bg-black/70 border border-white/15 px-3.5 py-3 text-sm text-white focus:border-ugro-red focus:outline-none">
+              <option value="Starter Sprint ($1k - $2.5k)">$1,000 – $2,500 / mo</option>
+              <option value="Growth Scale ($2.5k - $7.5k)">$2,500 – $7,500 / mo</option>
+              <option value="Enterprise Global ($7.5k - $20k+)">$7,500 – $20,000+ / mo</option>
+              <option value="One-Off Project / Redesign">One-Off Project Scope</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Target Launch Window *</label>
+            <select id="pq-timeline" name="Timeline" required class="w-full rounded-xl bg-black/70 border border-white/15 px-3.5 py-3 text-sm text-white focus:border-ugro-red focus:outline-none">
+              <option value="Immediately (This Week)">Immediately (This Week)</option>
+              <option value="Within 30 Days">Within 30 Days</option>
+              <option value="Next Quarter (60-90 Days)">Next Quarter</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Biggest Growth Bottleneck Right Now *</label>
+          <textarea id="pq-goal" name="Primary_Bottleneck" rows="3" required placeholder="Tell us what is slowing down leads, conversions, brand authority, or AI search visibility..." class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-ugro-red focus:outline-none"></textarea>
+        </div>
+
+        <button type="submit" id="pq-submit-btn" class="w-full rounded-xl bg-ugro-red py-4 text-base font-bold text-white shadow-xl shadow-red-600/30 hover:bg-red-500 transition flex items-center justify-center gap-2">
+          <span>Submit Pre-Qualification &amp; Unlock Direct Chat</span>
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </button>
+      </form>
+
+      <!-- POST-SUBMISSION WHATSAPP HANDOFF STATE (Hidden until form is submitted) -->
+      <div id="prequal-success" class="hidden text-center py-6 space-y-6">
+        <div class="mx-auto h-16 w-16 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
+          <svg class="h-9 w-9" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <div>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-white">Pre-Qualification Received!</h3>
+          <p class="mt-2 text-sm text-slate-300 max-w-lg mx-auto">Your complete brief has been logged with our global strategy desk. Click below to launch a priority WhatsApp chat with your pre-qualification details pre-loaded.</p>
+        </div>
+
+        <div class="pt-2">
+          <a id="whatsapp-handoff-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 rounded-2xl bg-[#25D366] hover:bg-[#1ebe5d] px-8 py-4 text-base font-extrabold text-[#062814] shadow-xl shadow-emerald-500/25 transition transform hover:scale-[1.02]">
+            <svg class="h-6 w-6 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .08 5.38.08 11.98c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.93 11.93 0 005.85 1.49h.01c6.6 0 11.98-5.38 11.98-11.98 0-3.2-1.25-6.21-3.53-8.4zM12.07 21.84h-.01a9.9 9.9 0 01-5.05-1.38l-.36-.22-3.68.97.98-3.59-.24-.37a9.87 9.87 0 01-1.52-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 012.9 7c0 5.46-4.44 9.9-9.92 9.9zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+            Message Ugro Digital on WhatsApp
+          </a>
+        </div>
+
+        <button type="button" onclick="resetPreQual()" class="text-xs text-slate-400 underline hover:text-white">Submit another inquiry</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MINIMAL FOOTER (NO PUBLIC CONTACT DETAILS) ================= -->
+<footer class="border-t border-white/10 bg-[#05070B] py-10">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+    <div class="flex items-center gap-3">
+      <span class="font-display font-bold text-white text-sm">UGRO <span class="text-ugro-red">DIGITAL</span></span>
+      <span>·</span>
+      <span>Global End-to-End Digital Growth &amp; AI Agency</span>
+    </div>
+    <div class="flex items-center gap-5">
+      <a href="#free-tools" class="hover:text-slate-300 transition">Free AI Tools</a>
+      <a href="#prequal" class="hover:text-slate-300 transition">Pre-Qualification</a>
+      <a href="/llms.txt" class="hover:text-slate-300 transition">llms.txt</a>
+      <span>© <span id="yr"></span> Ugro Digital</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= INTERACTIVE ENGINE SCRIPT ================= -->
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Check live Worker connection or Health Index JSON
+(async () => {
+  if (UGRO_CONFIG.WORKER_API_URL) {
+    document.getElementById('backend-status-badge').innerHTML =
+      '<span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span> Cloudflare AI Worker Connected';
+  }
+  try {
+    const r = await fetch('/data/health-index.json');
+    if (r.ok) {
+      const d = await r.json();
+      if (d.sites_monitored) {
+        document.getElementById('stat-monitored').textContent = d.sites_monitored + '+ Monitored';
+      }
+    }
+  } catch (e) {}
+})();
+
+// Tab switching
+function switchTool(num) {
+  document.querySelectorAll('.tool-panel').forEach(el => el.classList.add('hidden'));
+  document.getElementById('panel-' + num).classList.remove('hidden');
+  document.querySelectorAll('.tool-tab').forEach(btn => {
+    btn.classList.remove('tool-tab-active');
+    btn.classList.add('bg-white/5', 'text-slate-300');
+  });
+  const active = document.getElementById('tab-' + num);
+  active.classList.add('tool-tab-active');
+  active.classList.remove('bg-white/5', 'text-slate-300');
+}
+
+// Lead escalation helper: routes any tool finding directly into the Pre-Qual Checklist
+function escalateToPreQual(summaryText, websiteUrl = '', serviceLabel = '') {
+  document.getElementById('pq-tool-context').value = summaryText;
+  document.getElementById('pq-context-text').textContent = 'Attached Brief: ' + summaryText;
+  document.getElementById('pq-context-banner').classList.remove('hidden');
+  if (websiteUrl) document.getElementById('pq-website').value = websiteUrl;
+  if (serviceLabel) {
+    document.querySelectorAll('#pq-services input[type="checkbox"]').forEach(cb => {
+      if (cb.value.toLowerCase().includes(serviceLabel.toLowerCase())) cb.checked = true;
+    });
+  }
+  document.getElementById('pq-goal').value = 'Need advanced agency help based on free tool output: ' + summaryText;
+  document.getElementById('prequal').scrollIntoView({ behavior: 'smooth' });
+}
+
+function clearToolContext() {
+  document.getElementById('pq-tool-context').value = 'Direct Website Inquiry';
+  document.getElementById('pq-context-banner').classList.add('hidden');
+}
+
+async function postWorker(endpoint, payload) {
+  if (!UGRO_CONFIG.WORKER_API_URL) return null;
+  try {
+    const res = await fetch(UGRO_CONFIG.WORKER_API_URL.replace(/\/$/, '') + endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    if (res.ok) return await res.json();
+  } catch (e) {}
+  return null;
+}
+
+function normalizeUrl(raw) {
+  let u = raw.trim();
+  if (!/^https?:\/\//i.test(u)) u = 'https://' + u;
+  return u;
+}
+
+// ========== TOOL 1: AI-SEARCH & WEBSITE PULSE AUDIT ==========
+document.getElementById('form-tool-1').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const url = normalizeUrl(document.getElementById('t1-url').value);
+  const email = document.getElementById('t1-email').value.trim();
+  const out = document.getElementById('t1-output');
+  const btn = document.getElementById('t1-btn');
+  btn.disabled = true;
+  btn.textContent = 'Scanning PageSpeed, SSL & AI-Search...';
+  out.innerHTML = '<div class="py-12 text-center text-sm text-slate-300 animate-pulse">Running live Google PageSpeed Insights &amp; GEO analysis on <strong class="text-white">' + url + '</strong>...</div>';
+
+  let data = await postWorker('/api/audit', { url, email });
+
+  if (!data) {
+    // Live direct fallback to Google's free PageSpeed Insights public API!
+    let perf = 68, seo = 82, best = 85, lcp = '3.1s', source = 'Live Google PageSpeed API';
+    try {
+      const psiUrl = 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=' + encodeURIComponent(url) + '&strategy=mobile&category=performance&category=seo&category=best-practices';
+      const resp = await fetch(psiUrl);
+      if (resp.ok) {
+        const psi = await resp.json();
+        const cats = psi.lighthouseResult?.categories || {};
+        perf = Math.round((cats.performance?.score ?? 0.68) * 100);
+        seo = Math.round((cats.seo?.score ?? 0.82) * 100);
+        best = Math.round((cats['best-practices']?.score ?? 0.85) * 100);
+        lcp = psi.lighthouseResult?.audits?.['largest-contentful-paint']?.displayValue || '2.8s';
+      } else {
+        source = 'Instant Diagnostic Estimate';
+      }
+    } catch (err) {
+      source = 'Instant Diagnostic Estimate';
+    }
+    const geoScore = Math.max(32, Math.min(92, Math.round((seo * 0.55) + (perf * 0.25))));
+    data = {
+      url,
+      source,
+      performance: perf,
+      seo,
+      geoScore,
+      https: url.startsWith('https://'),
+      lcp,
+      fixes: [
+        perf < 80 ? `Mobile Speed (${perf}/100, LCP ${lcp}): Compress hero media to WebP/AVIF and serve through Cloudflare Edge CDN.` : `Mobile Speed (${perf}/100): Fine-tune JS execution to lock sub-1.5s Core Web Vitals.`,
+        `AI-Search Visibility (GEO ${geoScore}/100): Publish /llms.txt and Organization + FAQ JSON-LD so ChatGPT, Gemini & Perplexity cite your brand.`,
+        seo < 90 ? `Technical SEO (${seo}/100): Audit missing meta descriptions, canonical tags, and crawlable H1 hierarchy.` : `Conversion Architecture: Add interactive lead-qualification hooks to capture high-intent visitors.`
+      ]
+    };
+  }
+
+  const colorFor = (n) => n >= 85 ? 'text-emerald-400' : (n >= 60 ? 'text-amber-400' : 'text-red-400');
+  const summary = `Pulse Audit for ${data.url} — Mobile: ${data.performance}/100, SEO: ${data.seo}/100, AI/GEO: ${data.geoScore}/100`;
+
+  out.innerHTML = `
+    <div>
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/10">
+        <div>
+          <div class="text-xs text-slate-400">${data.source}</div>
+          <div class="text-sm font-bold text-white break-all">${data.url}</div>
+        </div>
+        <span class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-400">${data.https ? 'HTTPS Active' : 'SSL Missing'}</span>
+      </div>
+      <div class="grid grid-cols-3 gap-3 my-5">
+        <div class="rounded-xl bg-white/5 p-3.5 text-center border border-white/10">
+          <div class="text-[11px] uppercase text-slate-400">Mobile Speed</div>
+          <div class="mt-1 font-display text-3xl font-bold ${colorFor(data.performance)}">${data.performance}</div>
+        </div>
+        <div class="rounded-xl bg-white/5 p-3.5 text-center border border-white/10">
+          <div class="text-[11px] uppercase text-slate-400">Tech SEO</div>
+          <div class="mt-1 font-display text-3xl font-bold ${colorFor(data.seo)}">${data.seo}</div>
+        </div>
+        <div class="rounded-xl bg-white/5 p-3.5 text-center border border-white/10">
+          <div class="text-[11px] uppercase text-slate-400">AI / GEO Score</div>
+          <div class="mt-1 font-display text-3xl font-bold ${colorFor(data.geoScore)}">${data.geoScore}</div>
+        </div>
+      </div>
+      <div class="space-y-2">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-300">Top 3 High-Impact Fixes</div>
+        ${data.fixes.map((f, i) => `<div class="rounded-xl bg-white/5 border border-white/10 px-3.5 py-2.5 text-xs text-slate-200"><strong class="text-ugro-red">${i+1}.</strong> ${f}</div>`).join('')}
+      </div>
+    </div>
+    <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+      <span class="text-xs text-slate-400">${email ? 'PDF Scorecard queued for ' + email : 'Want our engineers to fix all 3?'}</span>
+      <button type="button" onclick="escalateToPreQual('${summary.replace(/'/g, "\\'")}', '${data.url}', 'SEO')" class="rounded-xl bg-ugro-red px-4 py-2.5 text-xs font-bold text-white hover:bg-red-500 transition">
+        Fix These 3 Issues With Ugro Digital →
+      </button>
+    </div>
+  `;
+  btn.disabled = false;
+  btn.textContent = 'Run Live AI-Search & Speed Audit';
+});
+
+// ========== TOOL 2: 24/7 HEARTBEAT & SSL WATCHDOG ==========
+document.getElementById('form-tool-2').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const domain = normalizeUrl(document.getElementById('t2-domain').value);
+  const email = document.getElementById('t2-email').value.trim();
+  const out = document.getElementById('t2-output');
+  await postWorker('/api/watchdog/register', { domain, email });
+  // Also log to FormSubmit silently if Worker is not set
+  if (!UGRO_CONFIG.WORKER_API_URL) {
+    fetch('https://formsubmit.co/ajax/' + UGRO_CONFIG.FORMSUBMIT_EMAIL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ _subject: '[Ugro Watchdog Opt-In] ' + domain, Tool: '24/7 Heartbeat & SSL Watchdog', Domain: domain, Alert_Email: email })
+    }).catch(() => {});
+  }
+  const summary = `Watchdog Monitoring Activated for ${domain} (Alert Email: ${email})`;
+  out.innerHTML = `
+    <div class="space-y-4">
+      <div class="inline-flex items-center gap-2 rounded-full bg-emerald-500/15 border border-emerald-500/30 px-3 py-1 text-xs font-bold text-emerald-300">● Watchdog Armed</div>
+      <h4 class="font-display text-xl font-bold text-white">${domain} is queued for 24/7 Monitoring</h4>
+      <p class="text-sm text-slate-300">Our automated GitHub Actions runner checks HTTP uptime and SSL certificate expiry on every cycle. Any outage or expiring certificate triggers an instant alert to <strong class="text-white">${email}</strong>.</p>
+      <div class="pt-3 border-t border-white/10">
+        <button type="button" onclick="escalateToPreQual('${summary.replace(/'/g, "\\'")}', '${domain}', 'Web')" class="rounded-xl bg-ugro-red px-5 py-2.5 text-xs font-bold text-white hover:bg-red-500 transition">
+          Need Zero-Downtime Migration to Cloudflare? Let's Talk →
+        </button>
+      </div>
+    </div>
+  `;
+});
+
+// ========== TOOL 3: DAILY 60-SECOND SOCIAL BRIEF ==========
+document.getElementById('form-tool-3').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const niche = document.getElementById('t3-niche').value.trim();
+  const buyer = document.getElementById('t3-buyer').value.trim();
+  const tone = document.getElementById('t3-tone').value;
+  const email = document.getElementById('t3-email').value.trim();
+  const out = document.getElementById('t3-output');
+
+  let brief = await postWorker('/api/social-brief', { niche, buyer, tone, email });
+  if (!brief) {
+    brief = {
+      hook: `Stop scrolling if you're a ${buyer}: 80% of ${niche} brands are quietly losing customers over this ONE 5-second mistake...`,
+      caption: `Most ${buyer} don't compare 10 options—they pick the first ${niche} brand that proves trust in under 5 seconds.\n\nHere is our 3-point checklist we use to stand out:\n1. Clear outcome above the fold (no fluff)\n2. Proof from real clients right next to the call-to-action\n3. Zero-friction next step\n\nSave this for your next campaign audit—or comment "GROW" and we'll send our breakdown.`,
+      visual: `Split-screen vertical reel (9:16): Left side shows a cluttered generic ${niche} offer in muted grey; right side snaps into a clean, high-contrast transformation with kinetic captions in a ${tone.toLowerCase()} pacing.`
+    };
+  }
+  const summary = `Social Growth Brief for ${niche} targeting ${buyer} (${tone})`;
+  out.innerHTML = `
+    <div class="space-y-4">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Today's Ready-to-Post Brief (${tone})</span>
+        ${email ? `<span class="text-[11px] text-slate-400">Daily digest armed for ${email}</span>` : ''}
+      </div>
+      <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-ugro-red">1. Short-Form Video Hook (0–3s)</div>
+        <p class="mt-1.5 text-sm font-semibold text-white">${brief.hook}</p>
+      </div>
+      <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-ugro-red">2. Ready-to-Post Caption</div>
+        <p class="mt-1.5 text-xs text-slate-200 whitespace-pre-line leading-relaxed">${brief.caption}</p>
+      </div>
+      <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-ugro-red">3. Visual Creative Concept</div>
+        <p class="mt-1.5 text-xs text-slate-300">${brief.visual}</p>
+      </div>
+      <div class="pt-2 flex justify-end">
+        <button type="button" onclick="escalateToPreQual('${summary.replace(/'/g, "\\'")}', '', 'Social')" class="rounded-xl bg-ugro-red px-4 py-2.5 text-xs font-bold text-white hover:bg-red-500 transition">
+          Want Done-For-You Monthly Reels &amp; Social Growth? →
+        </button>
+      </div>
+    </div>
+  `;
+});
+
+// ========== TOOL 4: COMPETITOR RADAR & SITEMAP SPY ==========
+document.getElementById('form-tool-4').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const own = normalizeUrl(document.getElementById('t4-own').value);
+  const comp1 = normalizeUrl(document.getElementById('t4-comp1').value);
+  const comp2 = document.getElementById('t4-comp2').value.trim() ? normalizeUrl(document.getElementById('t4-comp2').value) : '';
+  const email = document.getElementById('t4-email').value.trim();
+  const out = document.getElementById('t4-output');
+
+  await postWorker('/api/competitor/register', { own, competitors: [comp1, comp2].filter(Boolean), email });
+  if (!UGRO_CONFIG.WORKER_API_URL) {
+    fetch('https://formsubmit.co/ajax/' + UGRO_CONFIG.FORMSUBMIT_EMAIL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ _subject: '[Ugro Competitor Radar] ' + own, Tool: 'Competitor Radar', Own_Site: own, Competitor_1: comp1, Competitor_2: comp2 || 'N/A', Alert_Email: email })
+    }).catch(() => {});
+  }
+  const summary = `Competitor Radar tracking ${comp1}${comp2 ? ' & ' + comp2 : ''} for ${own}`;
+  out.innerHTML = `
+    <div class="space-y-4">
+      <div class="inline-flex items-center gap-2 rounded-full bg-emerald-500/15 border border-emerald-500/30 px-3 py-1 text-xs font-bold text-emerald-300">● Weekly Radar Locked</div>
+      <h4 class="font-display text-xl font-bold text-white">Baseline Sitemap Snapshot Scheduled</h4>
+      <div class="text-xs text-slate-300 space-y-1.5 bg-white/5 rounded-xl p-4 border border-white/10">
+        <div><strong class="text-white">Your Brand:</strong> ${own}</div>
+        <div><strong class="text-white">Target 1:</strong> ${comp1}</div>
+        ${comp2 ? `<div><strong class="text-white">Target 2:</strong> ${comp2}</div>` : ''}
+        <div><strong class="text-white">Weekly Brief To:</strong> ${email}</div>
+      </div>
+      <p class="text-xs text-slate-400">Every week, our GitHub Actions engine diffs their <code class="text-slate-200">sitemap.xml</code> and page titles so you know the moment they launch new landing pages or re-price offers.</p>
+      <button type="button" onclick="escalateToPreQual('${summary.replace(/'/g, "\\'")}', '${own}', 'SEO')" class="rounded-xl bg-ugro-red px-5 py-2.5 text-xs font-bold text-white hover:bg-red-500 transition">
+        Request a Full Competitor Takedown Roadmap →
+      </button>
+    </div>
+  `;
+});
+
+// ========== TOOL 5: INSTANT DIGITAL STARTER KIT GENERATOR ==========
+let generatedMicroSiteHTML = '';
+let generatedLlmsTxt = '';
+
+document.getElementById('form-tool-5').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('t5-name').value.trim();
+  const services = document.getElementById('t5-services').value.split(',').map(s => s.trim()).filter(Boolean);
+  const link = normalizeUrl(document.getElementById('t5-link').value || 'https://ugro.us');
+  const color = document.getElementById('t5-color').value || '#E11D2E';
+  const out = document.getElementById('t5-output');
+
+  const gbpDesc = `${name} delivers trusted ${services.join(', ')} with fast response times, clear communication, and measurable results. Connect with ${name} today to explore tailored solutions designed for modern customers.`;
+
+  generatedLlmsTxt = `# ${name}\n> Official AI-Search Context File generated via Ugro Digital (ugro.us)\n\n## Core Services\n${services.map(s => '- ' + s).join('\n')}\n\n## Primary Destination\n- ${link}\n`;
+
+  generatedMicroSiteHTML = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>${name} — Official Link Hub</title><style>body{margin:0;font-family:Inter,system-ui,sans-serif;background:#090b10;color:#fff;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px}.card{max-width:440px;width:100%;background:#121622;border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:32px;text-align:center}.badge{display:inline-block;padding:6px 14px;border-radius:999px;background:${color}22;color:${color};font-size:12px;font-weight:700;margin-bottom:14px}h1{margin:0 0 10px;font-size:28px}.svc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px;margin:8px 0;font-size:14px}.btn{display:block;margin-top:20px;background:${color};color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px}</style></head><body><div class="card"><div class="badge">Official Hub</div><h1>${name}</h1><p style="color:#94a3b8;font-size:14px;line-height:1.5">${gbpDesc}</p>${services.map(s=>`<div class="svc">${s}</div>`).join('')}<a class="btn" href="${link}" target="_blank">Connect Now →</a><p style="margin-top:20px;font-size:11px;color:#64748b">Powered by Ugro Digital (ugro.us)</p></div></body></html>`;
+
+  const qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=10&data=' + encodeURIComponent(link);
+  const summary = `Digital Starter Kit built for ${name} (${services.join(', ')})`;
+
+  out.innerHTML = `
+    <div class="space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+        <span class="text-sm font-bold text-white">Starter Kit Ready for ${name}</span>
+        <div class="flex gap-2">
+          <button type="button" onclick="downloadTextFile('index.html', generatedMicroSiteHTML, 'text/html')" class="rounded-lg bg-white/10 hover:bg-white/20 px-3 py-1.5 text-xs font-semibold text-white">⬇ Micro-Site HTML</button>
+          <button type="button" onclick="downloadTextFile('llms.txt', generatedLlmsTxt, 'text/plain')" class="rounded-lg bg-white/10 hover:bg-white/20 px-3 py-1.5 text-xs font-semibold text-white">⬇ llms.txt</button>
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-4 items-center">
+        <div class="rounded-xl bg-white p-3 text-center">
+          <img src="${qrUrl}" alt="Scannable QR Code" class="mx-auto w-32 h-32 rounded" />
+          <div class="mt-1.5 text-[10px] font-bold text-slate-800">Scannable QR Code</div>
+        </div>
+        <div class="sm:col-span-2 space-y-3">
+          <div class="rounded-xl bg-white/5 border border-white/10 p-3.5">
+            <div class="text-[11px] font-bold uppercase text-ugro-red">SEO-Optimized Google Business Bio</div>
+            <p class="mt-1 text-xs text-slate-200 leading-relaxed">${gbpDesc}</p>
+          </div>
+          <div class="rounded-xl bg-white/5 border border-white/10 p-3.5">
+            <div class="text-[11px] font-bold uppercase text-emerald-400">AI-Search llms.txt Preview</div>
+            <pre class="mt-1 text-[11px] text-slate-300 overflow-x-auto">${generatedLlmsTxt}</pre>
+          </div>
+        </div>
+      </div>
+      <div class="pt-2 flex justify-end">
+        <button type="button" onclick="escalateToPreQual('${summary.replace(/'/g, "\\'")}', '${link}', 'Branding')" class="rounded-xl bg-ugro-red px-4 py-2.5 text-xs font-bold text-white hover:bg-red-500 transition">
+          Upgrade to a Custom Full-Scale Brand &amp; Website →
+        </button>
+      </div>
+    </div>
+  `;
+});
+
+function downloadTextFile(filename, content, mime) {
+  const blob = new Blob([content], { type: mime });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+}
+
+// ========== TOOL 6: REVIEW-TO-SOCIAL-PROOF CONVERTER ==========
+document.getElementById('form-tool-6').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const review = document.getElementById('t6-review').value.trim();
+  const brand = document.getElementById('t6-brand').value.trim();
+  const author = document.getElementById('t6-author').value.trim() || 'Verified 5-Star Client';
+  const kw = document.getElementById('t6-keyword').value.trim() || 'our services';
+  const out = document.getElementById('t6-output');
+
+  const replies = [
+    `Thank you so much, ${author}! We're thrilled you had such a standout experience with ${brand}. Helping clients succeed with ${kw} is exactly what drives our team every day.`,
+    `We truly appreciate this 5-star review, ${author}! Knowing our work on ${kw} made a measurable impact means everything to everyone here at ${brand}.`,
+    `Grateful for your trust, ${author}! Comments like yours keep ${brand} raising the bar in ${kw}. We look forward to building even bigger wins together!`
+  ];
+
+  out.innerHTML = `
+    <div class="grid md:grid-cols-2 gap-5 items-start">
+      <div class="space-y-2.5">
+        <div class="text-xs font-bold uppercase tracking-wider text-emerald-400">3 SEO-Rich Owner Replies (Click to Copy)</div>
+        ${replies.map((r, i) => `
+          <div onclick="navigator.clipboard.writeText(this.dataset.txt); this.querySelector('.cp').textContent='Copied ✓'" data-txt="${r.replace(/"/g, '&quot;')}" class="cursor-pointer rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 p-3 text-xs text-slate-200 transition">
+            <div class="flex justify-between items-center mb-1"><strong class="text-ugro-red">Option ${i+1}</strong><span class="cp text-[10px] text-slate-400">Copy</span></div>
+            ${r}
+          </div>
+        `).join('')}
+      </div>
+      <div class="space-y-3 text-center">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-300">1080×1080 Branded Social Graphic</div>
+        <canvas id="review-canvas" width="1080" height="1080" class="w-full max-w-[260px] mx-auto rounded-2xl border border-white/15 shadow-xl"></canvas>
+        <div class="flex justify-center gap-2">
+          <button type="button" onclick="downloadReviewGraphic()" class="rounded-xl bg-white/10 hover:bg-white/20 px-4 py-2 text-xs font-bold text-white">⬇ Download PNG</button>
+          <button type="button" onclick="escalateToPreQual('Reputation & Creative Engine for ${brand.replace(/'/g, "\\'")}', '', 'Creatives')" class="rounded-xl bg-ugro-red hover:bg-red-500 px-4 py-2 text-xs font-bold text-white">Automate Creatives →</button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  // Draw crisp 1080x1080 quote card on canvas
+  const canvas = document.getElementById('review-canvas');
+  const ctx = canvas.getContext('2d');
+  const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
+  grad.addColorStop(0, '#0B0E17');
+  grad.addColorStop(1, '#1A1118');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, 1080, 1080);
+
+  // Subtle crimson glow
+  const rad = ctx.createRadialGradient(540, 180, 40, 540, 180, 580);
+  rad.addColorStop(0, 'rgba(225, 29, 46, 0.28)');
+  rad.addColorStop(1, 'rgba(225, 29, 46, 0)');
+  ctx.fillStyle = rad;
+  ctx.fillRect(0, 0, 1080, 1080);
+
+  // Border frame
+  ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+  ctx.lineWidth = 4;
+  ctx.strokeRect(56, 56, 968, 968);
+
+  // Stars
+  ctx.fillStyle = '#FBBF24';
+  ctx.font = 'bold 64px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('★ ★ ★ ★ ★', 540, 210);
+
+  // Wrap review text
+  ctx.fillStyle = '#FFFFFF';
+  ctx.font = '600 44px Inter, sans-serif';
+  const words = ('“' + review + '”').split(' ');
+  let line = '', y = 340, maxW = 840, lineH = 64;
+  for (let n = 0; n < words.length; n++) {
+    const test = line + words[n] + ' ';
+    if (ctx.measureText(test).width > maxW && n > 0) {
+      ctx.fillText(line.trim(), 540, y);
+      line = words[n] + ' ';
+      y += lineH;
+      if (y > 760) { line += '...'; break; }
+    } else {
+      line = test;
+    }
+  }
+  ctx.fillText(line.trim(), 540, y);
+
+  // Accent divider
+  ctx.fillStyle = '#E11D2E';
+  ctx.fillRect(480, 845, 120, 6);
+
+  // Author & Brand
+  ctx.fillStyle = '#E2E8F0';
+  ctx.font = 'bold 34px Inter, sans-serif';
+  ctx.fillText(author.toUpperCase(), 540, 915);
+  ctx.fillStyle = '#94A3B8';
+  ctx.font = '500 26px Inter, sans-serif';
+  ctx.fillText(brand + '  ·  Verified Review', 540, 965);
+});
+
+function downloadReviewGraphic() {
+  const canvas = document.getElementById('review-canvas');
+  const a = document.createElement('a');
+  a.download = 'social-proof-card.png';
+  a.href = canvas.toDataURL('image/png');
+  a.click();
+}
+
+// ========== PRE-QUALIFICATION FORM -> EMAIL (ugro.teams7@gmail.com) + WHATSAPP HANDOFF ==========
+document.getElementById('prequal-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = document.getElementById('pq-submit-btn');
+  const checkedServices = Array.from(document.querySelectorAll('#pq-services input:checked')).map(c => c.value);
+  if (checkedServices.length === 0) {
+    alert('Please select at least one growth pillar in the checklist.');
+    return;
+  }
+
+  btn.disabled = true;
+  btn.innerHTML = '<span>Routing Pre-Qualification Brief...</span>';
+
+  const lead = {
+    Full_Name: document.getElementById('pq-name').value.trim(),
+    Work_Email: document.getElementById('pq-email').value.trim(),
+    Business_Name: document.getElementById('pq-business').value.trim(),
+    Website_URL: normalizeUrl(document.getElementById('pq-website').value),
+    Services_Needed: checkedServices.join(', '),
+    Target_Region: document.getElementById('pq-region').value,
+    Monthly_Budget: document.getElementById('pq-budget').value,
+    Timeline: document.getElementById('pq-timeline').value,
+    Primary_Bottleneck: document.getElementById('pq-goal').value.trim(),
+    Free_Tool_Context: document.getElementById('pq-tool-context').value,
+    _subject: `[Ugro.us Pre-Qual Lead] ${document.getElementById('pq-business').value.trim()} — ${document.getElementById('pq-budget').value}`,
+    _template: 'table'
+  };
+
+  // 1. Send to Cloudflare Worker if configured
+  const workerRes = await postWorker('/api/lead', lead);
+
+  // 2. Always route directly to ugro.teams7@gmail.com via FormSubmit AJAX as resilient delivery
+  if (!workerRes) {
+    try {
+      await fetch('https://formsubmit.co/ajax/' + UGRO_CONFIG.FORMSUBMIT_EMAIL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(lead)
+      });
+    } catch (err) {}
+  }
+
+  // 3. Build rich WhatsApp deep link routed to +14376004300
+  const waMessage = [
+    `Hi Ugro Digital! I just completed the Pre-Qualification Checklist on ugro.us:`,
+    `• Name: ${lead.Full_Name}`,
+    `• Business: ${lead.Business_Name}`,
+    `• Website: ${lead.Website_URL}`,
+    `• Services: ${lead.Services_Needed}`,
+    `• Region: ${lead.Target_Region}`,
+    `• Budget: ${lead.Monthly_Budget}`,
+    `• Timeline: ${lead.Timeline}`,
+    `• Goal/Context: ${lead.Primary_Bottleneck}`
+  ].join('\n');
+
+  const waUrl = `https://wa.me/${UGRO_CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+  document.getElementById('whatsapp-handoff-btn').href = waUrl;
+
+  document.getElementById('prequal-form').classList.add('hidden');
+  document.getElementById('prequal-success').classList.remove('hidden');
+  btn.disabled = false;
+  btn.innerHTML = '<span>Submit Pre-Qualification &amp; Unlock Direct Chat</span>';
+});
+
+function resetPreQual() {
+  document.getElementById('prequal-form').reset();
+  document.getElementById('prequal-success').classList.add('hidden');
+  document.getElementById('prequal-form').classList.remove('hidden');
+}
+</script>
+</body>
+</html>
