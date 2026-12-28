@@ -1,17 +1,5 @@
-name = "ugro-ai-worker"
-main = "src/index.js"
-compatibility_date = "2026-01-01"
+name = "ugro"
+compatibility_date = "2026-12-29"
 
-# Free Cloudflare Workers AI binding (10,000 free neurons/day)
-[ai]
-binding = "AI"
-
-[vars]
-LEAD_INBOX = "ugro.teams7@gmail.com"
-ALLOWED_ORIGIN = "https://ugro.us"
-
-# Set secrets securely via CLI:
-# wrangler secret put GAS_WEBHOOK_URL
-# wrangler secret put GAS_SHARED_SECRET
-# wrangler secret put PAGESPEED_API_KEY
-# wrangler secret put BREVO_API_KEY
+[assets]
+directory = "."
